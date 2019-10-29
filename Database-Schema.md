@@ -6,10 +6,14 @@
 | `name`            |   string  |                       not null |
 | `email`           |   string  |      not null, indexed, unique |
 | `password_digest` |   string  |                       not null |
-| `session_token`   |   string  | not null, indexed, unique      |
-| `author_id`       |  integer  | not null, indexed, foreign key |
+| `session_token`   |   string  |      not null, indexed, unique |
+| `author_id`       |  integer  |      not null, indexed, unique |
 | `created_at`      |  datetime |                       not null |
 | `updated_at`      |  datetime |                       not null |
+
+* index on `email, unique: true`
+* index on `email, unique: true`
+* index on session_token, unique: true`
 
 # `recipes`
 
@@ -27,6 +31,8 @@
 | `updated_at`   |  datetime |                       not null |
 
 * `issue_id` references `issue`
+* index on `rating`
+* index on `issue_id`
 
 # `comments`
 
@@ -36,10 +42,12 @@
 | `rating`       |   string  |                       not null |
 | `body`         |   string  |                       not null |
 | `recipe_id`    |  integer  | not null, indexed, foreign key |
-| `author_id`    |  integer  | not null, indexed, foreign key |
+| `author_id`    |  integer  |          not null, foreign key |
 | `publish_date` |   string  |                       not null |
 | `created_at`   |  datetime |                       not null |
 | `updated_at`   |  datetime |                       not null |
 
 * `recipe_id` references `recipes`
 * `author_id` references `users`
+* index on `recipe_id`
+
