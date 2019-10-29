@@ -27,3 +27,19 @@
 | `updated_at`   |  datetime |                       not null |
 
 * `issue_id` references `issue`
+
+# `comments`
+
+| column name    | data type |                        details |
+|----------------|:---------:|-------------------------------:|
+| `id`           |  integer  |          not null, primary key |
+| `rating`       |   string  |                       not null |
+| `body`         |   string  |                       not null |
+| `recipe_id`    |  integer  | not null, indexed, foreign key |
+| `author_id`    |  integer  | not null, indexed, foreign key |
+| `publish_date` |   string  |                       not null |
+| `created_at`   |  datetime |                       not null |
+| `updated_at`   |  datetime |                       not null |
+
+* `recipe_id` references `recipes`
+* `author_id` references `users`
