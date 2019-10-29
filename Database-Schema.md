@@ -18,7 +18,11 @@
 | `rating`       |   string  |              not null, indexed |
 | `body`         |   string  |                       not null |
 | `media_links`  |   string  |                                |
-| `issue_date`   |   string  | not null, indexed, foreign key |
+| `author_name`  |   string  |                       not null |
+| `issue_date`   |   string  |                       not null |
+| `issue_id`     |  integer  | not null, indexed, foreign key |
 | `publish_date` |   string  |                       not null |
 | `created_at`   |  datetime |                       not null |
 | `updated_at`   |  datetime |                       not null |
+
+* `issue_id` references `issue`
