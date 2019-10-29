@@ -51,3 +51,12 @@
 * `author_id` references `users`
 * index on `recipe_id`
 
+| column name  | data type |                        details |
+|--------------|:---------:|-------------------------------:|
+| `id`         |  integer  |          not null, primary key |
+| `issue_name` |   string  |                       not null |
+| `recipe_id`  |  integer  | not null, indexed, foreign key |
+| `created_at` |  datetime |                       not null |
+| `updated_at` |  datetime |                       not null |
+
+* `recipe_id` references `recipes`
