@@ -9,3 +9,16 @@
 | `session_token`   |   string  | not null, indexed, unique |
 | `created_at`      |  datetime |                  not null |
 | `updated_at`      |  datetime |                  not null |
+
+# `recipes`
+
+| column name    | data type |                        details |
+|----------------|:---------:|-------------------------------:|
+| `id`           |  integer  |          not null, primary key |
+| `rating`       |   string  |              not null, indexed |
+| `body`         |   string  |                       not null |
+| `media_links`  |   string  |                                |
+| `issue_date`   |   string  | not null, indexed, foreign key |
+| `publish_date` |   string  |                       not null |
+| `created_at`   |  datetime |                       not null |
+| `updated_at`   |  datetime |                       not null |
