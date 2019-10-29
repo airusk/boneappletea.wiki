@@ -13,7 +13,7 @@
 
 * index on `email, unique: true`
 * index on `email, unique: true`
-* index on session_token, unique: true`
+* index on `session_token, unique: true`
 
 # `recipes`
 
@@ -25,14 +25,14 @@
 | `media_links`  |   string  |                                |
 | `author_name`  |   string  |                       not null |
 | `issue_date`   |   string  |                       not null |
-| `issue_id`     |  integer  | not null, indexed, foreign key |
+| `tag_id`       |   integer | not null, indexed, foreign key |
 | `publish_date` |   string  |                       not null |
 | `created_at`   |  datetime |                       not null |
 | `updated_at`   |  datetime |                       not null |
 
-* `issue_id` references `issue`
+* `tag_id` references `tags`
 * index on `rating`
-* index on `issue_id`
+* index on `tag_id`
 
 # `comments`
 
@@ -51,10 +51,12 @@
 * `author_id` references `users`
 * index on `recipe_id`
 
+# `tags`
+
 | column name  | data type |                        details |
 |--------------|:---------:|-------------------------------:|
 | `id`         |  integer  |          not null, primary key |
-| `issue_name` |   string  |                       not null |
+| `tag_name`   |  string   |                       not null |
 | `recipe_id`  |  integer  | not null, indexed, foreign key |
 | `created_at` |  datetime |                       not null |
 | `updated_at` |  datetime |                       not null |
