@@ -25,6 +25,32 @@
         author_name: "Atom Shandler"
       }
     },
-
-
+    comments:  {
+      3:  {
+        id: 3,
+        rating: 5,
+        body: "amazing recipe! :) my husband loved it",
+      },
+      15:  {
+        id: 5,
+        rating: 1,
+        body: "it's not 100% authentic if it uses greek yogurt!",
+      }
+    },
+    tags:  {
+      6:  {
+        id: 6,
+        name: "egg"
+      },
+      7:  {
+        id: 7,
+        name: "garlic"
+      },
+      8:  {
+        id: 8,
+        name: "onion"
+      }
+    }
+  }
+}
 ```
