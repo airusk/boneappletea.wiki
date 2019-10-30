@@ -1,4 +1,5 @@
-# `users`
+# Database Schema
+## `users`
 
 | column name       | data type |                        details |
 |-------------------|:---------:|-------------------------------:|
@@ -16,7 +17,7 @@
 * index on `session_token, unique: true`
 
 
-# `recipes`
+## `recipes`
 
 | column name    | data type |                        details |
 |----------------|:---------:|-------------------------------:|
@@ -36,7 +37,7 @@
 * index on `tag_id`
 
 
-# `comments`
+## `comments`
 
 | column name    | data type |                        details |
 |----------------|:---------:|-------------------------------:|
@@ -54,7 +55,7 @@
 * index on `recipe_id`
 
 
-# `tags`
+## `tags`
 
 | column name  | data type |                        details |
 |--------------|:---------:|-------------------------------:|
