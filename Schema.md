@@ -65,4 +65,4 @@
 | `created_at` |  datetime |                       not null |
 | `updated_at` |  datetime |                       not null |
 
-* recipe_id` references `recipes`
+* `recipe_id` references `recipes`
