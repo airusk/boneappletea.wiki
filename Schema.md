@@ -22,7 +22,7 @@
 | column name    | data type |                        details |
 |----------------|:---------:|-------------------------------:|
 | `id`           |  integer  |          not null, primary key |
-| `rating`       |   string  |              not null, indexed |
+| `rating`       |  integer  |              not null, indexed |
 | `body`         |   string  |                       not null |
 | `media_links`  |   string  |                                |
 | `author_name`  |   string  |                       not null |
