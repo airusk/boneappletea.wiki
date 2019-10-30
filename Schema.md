@@ -34,7 +34,6 @@
 
 * `tag_id` references `tags`
 * index on `rating`
-* index on `tag_id`
 
 
 ## `comments`
