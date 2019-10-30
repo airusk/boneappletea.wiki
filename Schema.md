@@ -28,7 +28,6 @@
 | `media_links`  |    blob   |                                |
 | `author_name`  |   string  |                       not null |
 | `issue_date`   |   string  |                       not null |
-| `tag_ids`      |   string  | not null, indexed, foreign key |
 | `publish_date` |   string  |                       not null |
 | `created_at`   |  datetime |                       not null |
 | `updated_at`   |  datetime |                       not null |
@@ -61,6 +60,9 @@
 | column name  | data type |                        details |
 |--------------|:---------:|-------------------------------:|
 | `id`         |  integer  |          not null, primary key |
+| `recipe_id`  |  integer  |          not null, foreign key |
 | `name`       |  string   |                       not null |
 | `created_at` |  datetime |                       not null |
 | `updated_at` |  datetime |                       not null |
+
+* recipe_id` references `recipes`
