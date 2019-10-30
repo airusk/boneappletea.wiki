@@ -15,6 +15,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
+
 # `recipes`
 
 | column name    | data type |                        details |
@@ -34,6 +35,7 @@
 * index on `rating`
 * index on `tag_id`
 
+
 # `comments`
 
 | column name    | data type |                        details |
@@ -51,14 +53,12 @@
 * `author_id` references `users`
 * index on `recipe_id`
 
+
 # `tags`
 
 | column name  | data type |                        details |
 |--------------|:---------:|-------------------------------:|
 | `id`         |  integer  |          not null, primary key |
-| `tag_name`   |  string   |                       not null |
-| `recipe_id`  |  integer  | not null, indexed, foreign key |
+| `name`       |  string   |                       not null |
 | `created_at` |  datetime |                       not null |
 | `updated_at` |  datetime |                       not null |
-
-* `recipe_id` references `recipes`
