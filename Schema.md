@@ -21,6 +21,7 @@
 
 | column name    | data type |                        details |
 |----------------|:---------:|-------------------------------:|
+| `title`        |   string  |                       not null |
 | `id`           |  integer  |          not null, primary key |
 | `rating`       |  integer  |              not null, indexed |
 | `body`         |   string  |                       not null |
