@@ -6,7 +6,7 @@ boneappletea is a [bonappétit](https://www.bonappetit.com/) clone which allows 
 ## 2. New Account creation, login, and guest/demo login
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Logged in users can create and edit their own comments
+* Logged in users have their own comments
 
 ## 3. Recipes
 * Users logged in/out can view recipes
@@ -14,7 +14,7 @@ boneappletea is a [bonappétit](https://www.bonappetit.com/) clone which allows 
 * Recipes have tags associated with them
 
 ## 4. Comments
-* Logged in users can leave comments on recipes
+* Logged in users can create/edit/delete comments on recipes
 * Logged in users can rate recipes via comments
 
 ## 5. Recipe Index
