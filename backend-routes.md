@@ -13,7 +13,7 @@
 * `DELETE /api/session` - log out
 
 ## `recipes`
-* `GET /api/recipes` - returns relevant recipes (filtered by `data`/`params`)
+* `GET /api/recipes` - index of recipes
 * `GET /api/recipes/:id` - returns a recipe
 
 ## `comments`
@@ -21,3 +21,5 @@
 * `PATCH /api/recipes/:recipe_id/comment/edit` - edit a comment on a recipe
 * `DELETE /api/recipes/:recipe_id/comment` - delete a comment on a recipe
 
+## `tags`
+* `GET /api/tags` - returns relevant recipes (filtered by `data`/`params`)
