@@ -30,3 +30,4 @@ boneappletea is a [bonappétit](https://www.bonappetit.com/) clone which allows 
 * Logged in users can bookmark recipes
 * Logged in users can share links to the recipe
 * Logged out users can leave comments and ratings
+* Special users (entails changing Users schema) can publish recipes
