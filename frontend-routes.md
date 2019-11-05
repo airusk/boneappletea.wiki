@@ -10,11 +10,11 @@ The structure of our components:
 The following are routes of main components within `App`; these will render under our `NavBar`.
 
 * `/`
-  * Splash
+  * `Splash`
 * `/login`
-  * SessionForm
+  * `SessionForm`
 * `/signup`
-  * SessionForm
+  * `SessionForm`
 * `/recipes`
   * `RecipeIndex`
     * `RecipeIndexItem`
