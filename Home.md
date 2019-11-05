@@ -2,7 +2,7 @@ Welcome to the boneappletéa wiki!
 
 # boneappletéa Design Documents
 
-[boneappletéa Live (bonappétit for now)](https://www.bonappetit.com/)
+boneappletéa Live [(bonappétit for now)](https://www.bonappetit.com/)
 
 * [MVP List](https://github.com/airusk/boneappletea/wiki/mvp-list)
 * [Schema](https://github.com/appacademy/bluebird/wiki/schema)
