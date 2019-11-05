@@ -30,12 +30,12 @@
 * `taggings_id` references `taggings`
 
 
-## `steps`
+## `ingredients`
 
 | column name  | data type |                        details |
 |--------------|:---------:|-------------------------------:|
 | `id`         |  integer  |          not null, primary key |
-| `body`       |   string  |                       not null |
+| `text`       |   string  |                       not null |
 | `recipe_id`  |  integer  | not null, indexed, foreign key |
 | `ord`        |  integer  |                       not null |
 | `created_at` |  datetime |                       not null |
@@ -44,12 +44,12 @@
 * `recipe_id` references `recipe`
 
 
-## `ingredients`
+## `steps`
 
 | column name  | data type |                        details |
 |--------------|:---------:|-------------------------------:|
 | `id`         |  integer  |          not null, primary key |
-| `text`       |   string  |                       not null |
+| `body`       |   string  |                       not null |
 | `recipe_id`  |  integer  | not null, indexed, foreign key |
 | `ord`        |  integer  |                       not null |
 | `created_at` |  datetime |                       not null |
