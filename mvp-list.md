@@ -3,28 +3,28 @@ boneappletea is a [bonappétit](https://www.bonappetit.com/) clone which allows 
 
 ## 1. Hosting on Heroku
 
-## 2. New Account creation, login, and guest/demo login
+## 2. New Account creation, login, and guest/demo login (2 days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Logged in users have their own comments
 
-## 3. Recipes
+## 3. Recipes (2.5 days)
 * Users logged in/out can view recipes
 * Logged in users can save save recipes
 * Recipes have tags associated with them
 
-## 4. Comments
+## 4. Comments (1 day)
 * Logged in users can create/edit/delete comments on recipes
 * Logged in users can rate recipes via comments
 
-## 5. Recipe Index
+## 5. Recipe Index (1 day)
 * Index for all recipes
 * Serves the content for the splash page
 
-## 6. Search Recipes via Tags
+## 6. Search Recipes via Tags (3 days)
 * Queries the Recipe Index for matching tags
 
-## 7. Production README
+## 7. Production README (0.5 days)
 
 ## Bonus: Bookmarks, Shares, Anonymous Comments 
 * Logged in users can bookmark recipes
