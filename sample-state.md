@@ -20,9 +20,7 @@
         title: "29-Minute Shakshuka with Coconut Milk",
         rating: 4,
         body: "Shakshuka, the medley of flavors you didn\'t know you were missing",
-        media_links: { main: "shakshuka_main.png", step1: "shakshuka1.gif" },
-        // consider changing data type
-        author_name: "Atom Shandler"
+        author_id: 5
       }
     },
     comments:  {
