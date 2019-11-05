@@ -20,7 +20,3 @@ The following are routes of main components within `App`; these will render unde
     * `RecipeIndexItem`
 * `/recipes/:recipeId`
   * `RecipeIndexItem`
-* `/recipes/comments/:commentId/new`
-  * CommentForm
-* `/recipes/comments/:commentId/edit`
-  * CommentForm
