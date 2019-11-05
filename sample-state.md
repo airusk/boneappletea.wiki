@@ -50,5 +50,10 @@
       }
     }
   }
+  errors: {
+    login: ["Incorrect username/password combination"],
+    commentForm: ["Body can't be blank"],
+  },
+  session: { currentUserId: 25 }
 }
 ```
