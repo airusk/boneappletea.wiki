@@ -1,6 +1,6 @@
 Welcome to the boneappletea wiki!
 
-# boneappletéa Design Documents
+# boneappletea Design Documents
 
 boneappletéa Live [(bonappétit for now)](https://www.bonappetit.com/)
 
