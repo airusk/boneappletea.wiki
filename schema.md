@@ -44,11 +44,14 @@
 * `recipe_id` references `recipe`
 
 
+## `ingredients`
+
 | column name  | data type |                        details |
 |--------------|:---------:|-------------------------------:|
 | `id`         |  integer  |          not null, primary key |
 | `text`       |   string  |                       not null |
 | `recipe_id`  |  integer  | not null, indexed, foreign key |
+| `ord`        |  integer  |                       not null |
 | `created_at` |  datetime |                       not null |
 | `updated_at` |  datetime |                       not null |
 
