@@ -1,4 +1,4 @@
-Welcome to the boneappletéa wiki!
+Welcome to the boneappletea wiki!
 
 # boneappletéa Design Documents
 
