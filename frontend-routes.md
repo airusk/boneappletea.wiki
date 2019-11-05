@@ -5,9 +5,22 @@ The structure of our components:
 * `Root` 
   * `App`
     * NavBar
-    * <Main Component>
+    * (main component)
 
-The following are routes of components within `App`; these will render under our `NavBar`.
+The following are routes of main components within `App`; these will render under our `NavBar`.
 
 * `/`
-* `/`
+  * Splash
+* `/login`
+  * SessionForm
+* `/signup`
+  * SessionForm
+* `/recipes`
+  * `RecipeIndex`
+    * `RecipeIndexItem`
+* `/recipes/:recipeId`
+  * `RecipeIndexItem`
+* `/recipes/comments/:commentId/new`
+  * CommentForm
+* `/recipes/comments/:commentId/edit`
+  * CommentForm
