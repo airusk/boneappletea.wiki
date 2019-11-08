@@ -23,11 +23,8 @@
 | `title`        |   string  |                       not null |
 | `body`         |   string  |                       not null |
 | `user_id`      |  integer  |          not null, foreign key |
-| `taggings_id`  |  integer  | not null, indexed, foreign key |
 | `created_at`   |  datetime |                       not null |
 | `updated_at`   |  datetime |                       not null |
-
-* `taggings_id` references `taggings`
 
 
 ## `ingredients`
