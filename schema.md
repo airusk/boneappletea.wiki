@@ -28,6 +28,7 @@
 
 * index on `user_id`
 
+
 ## `ingredients`
 
 | column name  | data type |                        details |
