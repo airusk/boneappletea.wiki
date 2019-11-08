@@ -1,5 +1,5 @@
 # MVP List
-boneappletea is a [bonappétit](https://www.bonappetit.com/) clone which allows users to browse, search, and review recipes put out by professional chefs at ba's test kitchen.
+boneappletea is a [bonappétit](https://www.bonappetit.com/) clone which allows users to browse, search, and review recipes.
 
 ## 1. Hosting on Heroku (11/08/2019)
 
