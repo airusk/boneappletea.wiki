@@ -1,9 +1,9 @@
 # MVP List
 boneappletea is a [bonappétit](https://www.bonappetit.com/) clone which allows users to browse, search, and review recipes put out by professional chefs at ba's test kitchen.
 
-## 1. Hosting on Heroku
+## 1. Hosting on Heroku (11/08/2019)
 
-## 2. New Account creation, login, and guest/demo login (2 days)
+## 2. New Account creation, login, and guest/demo login (11/08/2019, 2 days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Logged in users have their own comments
