@@ -13,13 +13,14 @@ boneappletea is a [bonappétit](https://www.bonappetit.com/) clone which allows 
 * Logged in users can save save recipes
 * Recipes have tags associated with them
 
-## 4. Comments (1 day)
+## 4. Recipe Index (1 day)
+* Index for all recipes
+* Serves the content for the splash page
+
+## 5. Comments (1 day)
 * Logged in users can create/edit/delete comments on recipes
 * Logged in users can rate recipes via comments
 
-## 5. Recipe Index (1 day)
-* Index for all recipes
-* Serves the content for the splash page
 
 ## 6. Search Recipes via Tags (3 days)
 * Queries the Recipe Index for matching tags
