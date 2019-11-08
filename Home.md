@@ -2,7 +2,7 @@ Welcome to the boneappletea wiki!
 
 # boneappletea Design Documents
 
-boneappletéa Live [(bonappétit for now)](https://www.bonappetit.com/)
+[boneappletéa Live](https://boneappletea.herokuapp.com/#/)
 
 * [MVP List](https://github.com/airusk/boneappletea/wiki/mvp-list)
 * [Schema](https://github.com/airusk/boneappletea/wiki/schema)
