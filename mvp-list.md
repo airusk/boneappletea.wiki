@@ -8,12 +8,12 @@ boneappletea is a [bonappétit](https://www.bonappetit.com/) clone which allows 
 * Users can use a demo login to try the site
 * Logged in users have their own comments
 
-## 3. Recipes (2.5 days)
+## 3. Recipes (2 days)
 * Users logged in/out can view recipes
 * Logged in users can save save recipes
 * Recipes have tags associated with them
 
-## 4. Recipe Index (1 day)
+## 4. Recipe Index (2 days)
 * Index for all recipes
 * Serves the content for the splash page
 
