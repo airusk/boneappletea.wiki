@@ -41,7 +41,7 @@
 | `created_at` |  datetime |                       not null |
 | `updated_at` |  datetime |                       not null |
 
-* `recipe_id` references `recipe`
+* `recipe_id` references `recipes`
 
 
 ## `steps`
@@ -55,7 +55,7 @@
 | `created_at` |  datetime |                       not null |
 | `updated_at` |  datetime |                       not null |
 
-* `recipe_id` references `recipe`
+* `recipe_id` references `recipes`
 
 
 ## `comments`
@@ -98,5 +98,18 @@
 | `created_at` |  datetime |                       not null |
 | `updated_at` |  datetime |                       not null |
 
-* `recipe_id` references `recipe`
+* `recipe_id` references `recipes`
 * `tag_id` references `tags`
+
+## `bookmarks`
+
+| column name  | data type |                        details |
+|--------------|:---------:|-------------------------------:|
+| `id`         |  integer  |          not null, primary key |
+| `user_id`    |  integer  |          not null, foreign key |
+| `recipe_id`  |  integer  |          not null, foreign key |
+| `created_at` |  datetime |                       not null |
+| `updated_at` |  datetime |                       not null |
+
+* `user_id` references `users`
+* `recipe_id` references `recipes`
